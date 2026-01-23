@@ -142,3 +142,19 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  padding: 10px;
+  background-color: #f0f8ff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.participants-list li {
+  margin-bottom: 5px;
+  color: #333;
+}
